@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valor Infotech | Connect. Rise. Succeed.</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --primary: #0b4f8a;
+  --primary-dark: #082f5c;
+  --accent: #f57c00;
+  --light: #f4f7fb;
+  --dark: #111827;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--light);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  background: white;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 18px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar img {
+  height: 55px;
+}
+
+nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  color: var(--dark);
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+.nav-btn {
+  background: var(--primary);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: white;
+  padding: 140px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 52px;
+  font-weight: 700;
+  animation: fadeUp 1s ease forwards;
+}
+
+.hero p {
+  margin-top: 25px;
+  font-size: 20px;
+  opacity: 0.9;
+  animation: fadeUp 1.3s ease forwards;
+}
+
+.tagline {
+  margin-top: 25px;
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: #ffd9b3;
+  animation: fadeUp 1.6s ease forwards;
+}
+
+.hero-buttons {
+  margin-top: 45px;
+  animation: fadeUp 1.9s ease forwards;
+}
+
+.hero button {
+  padding: 15px 35px;
+  margin: 10px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary-btn {
+  background: var(--accent);
+  color: white;
+}
+
+.secondary-btn {
+  background: white;
+  color: var(--primary);
+}
+
+.hero button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* SECTIONS */
+.section {
+  padding: 110px 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 38px;
+  margin-bottom: 25px;
+}
+
+.section p {
+  max-width: 750px;
+  margin: auto;
+  color: #555;
+}
+
+/* SERVICES */
+.services-grid {
+  margin-top: 70px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 35px;
+}
+
+.service {
+  background: white;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+  transition: 0.3s;
+  border-top: 4px solid var(--accent);
+}
+
+.service:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 25px 55px rgba(0,0,0,0.08);
+}
+
+.service h3 {
+  color: var(--primary);
+  margin-bottom: 15px;
+}
+
+/* CONTACT */
+.contact {
+  background: white;
+}
+
+.contact-box {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 35px;
+}
+
+.contact-item {
+  padding: 35px;
+  background: var(--light);
+  border-radius: 12px;
+}
+
+/* FOOTER */
+footer {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+  font-size: 14px;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from { opacity:0; transform:translateY(20px); }
+  to { opacity:1; transform:translateY(0); }
+}
+
+@media(max-width:768px){
+  .hero h1 { font-size: 36px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="navbar">
+    <img src="logo.png" alt="Valor Infotech Logo">
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="nav-btn">Get Started</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Empowering Careers Through Technology</h1>
+  <p>Strategic staffing, industry-focused training, and career transformation solutions across USA and Canada.</p>
+  <div class="tagline">Connect. Rise. Succeed.</div>
+  <div class="hero-buttons">
+    <button class="primary-btn">Explore Services</button>
+    <button class="secondary-btn">Contact Us</button>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container">
+    <h2>About Valor Infotech</h2>
+    <p>
+      Valor Infotech is a trusted IT services and career enablement company helping professionals and organizations grow through staffing excellence, structured training, and long-term development strategies.
+      <br><br>
+      We specialize in guiding H4, L2, H1B, OPT, Green Card, Work Permit, PR, and Citizen candidates toward successful careers in the tech industry across the USA and Canada.
+    </p>
+  </div>
+</section>
+
+<section id="services" class="section">
+  <div class="container">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+      <div class="service"><h3>Staffing</h3><p>Connecting skilled professionals with top industry opportunities.</p></div>
+      <div class="service"><h3>Training</h3><p>Industry-aligned programs preparing candidates for real-world success.</p></div>
+      <div class="service"><h3>Skill Development</h3><p>Advanced upskilling to strengthen technical capabilities.</p></div>
+      <div class="service"><h3>Career Enhancement</h3><p>Interview preparation and career mentoring support.</p></div>
+      <div class="service"><h3>Documentation Support</h3><p>Professional assistance with resumes and profiles.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <div class="container">
+    <h2>Contact Us</h2>
+    <div class="contact-box">
+      <div class="contact-item"><strong>Email</strong><p>Contact@Valor-infotech.com</p></div>
+      <div class="contact-item"><strong>Phone</strong><p>+1 437 888 1441</p></div>
+      <div class="contact-item"><strong>Address</strong><p>303-2001 Brunswick St<br>Halifax, Nova Scotia<br>B3J 3J7</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Valor Infotech. All Rights Reserved.
+</footer>
+
+</body>
+</html>
